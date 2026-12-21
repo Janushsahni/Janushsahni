@@ -1,24 +1,25 @@
-&#x20;\<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:3d0000,55\:FF0000,80:3d0000,100:000000&height=210&section=header&text=JANUSH%20SAHNI&fontSize=52&fontColor=FF2020&fontAlignY=35&desc=CYBERSECURITY%20%7C%20ENGINEERING%20%7C%20INNOVATION&descSize=15&descColor=E0E0E0&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,25:3d0000,55\:FF0000,80:3d0000,100:000000\&height=210\&section=header\&text=JANUSH%20SAHNI\&fontSize=52\&fontColor=FF2020\&fontAlignY=35\&desc=CYBERSECURITY%20%7C%20ENGINEERING%20%7C%20INNOVATION\&descSize=15\&descColor=E0E0E0\&descAlignY=58\&animation=fadeIn)" />
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=19&duration=2500&pause=700&color=FF2020&center=true&vCenter=true&repeat=true&width=750&height=45&lines=SKYNET+CONNECTION+ESTABLISHED;SYSTEM+DIAGNOSTICS+RUNNING;MISSION%3A+FIND.+TEST.+SECURE.;EXPLORE+THE+UNKNOWN.;I](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono\&weight=700\&size=19\&duration=2500\&pause=700\&color=FF2020\&center=true\&vCenter=true\&repeat=true\&width=750\&height=45\&lines=SKYNET+CONNECTION+ESTABLISHED;SYSTEM+DIAGNOSTICS+RUNNING;MISSION%3A+FIND.+TEST.+SECURE.;EXPLORE+THE+UNKNOWN.;I)'LL+BE+BACK...WITH+ANOTHER+PROJECT." alt="System status animation" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:3d0000,55:FF0000,80:3d0000,100:000000&height=210&section=header&text=JANUSH%20SAHNI&fontSize=52&fontColor=FF2020&fontAlignY=35&desc=CYBERSECURITY%20%7C%20ENGINEERING%20%7C%20INNOVATION&descSize=15&descColor=E0E0E0&descAlignY=58&animation=fadeIn" />
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=19&duration=2500&pause=700&color=FF2020&center=true&vCenter=true&repeat=true&width=750&height=45&lines=SKYNET+CONNECTION+ESTABLISHED;SYSTEM+DIAGNOSTICS+RUNNING;MISSION%3A+FIND.+TEST.+SECURE.;EXPLORE+THE+UNKNOWN.;I%27LL+BE+BACK...WITH+ANOTHER+PROJECT." alt="System status animation" />
 
-\<img src="[https://komarev.com/ghpvc/?username=Janushsahni&label=VISITOR+SIGNATURES&style=for-the-badge&color=FF0000&labelColor=080808](https://komarev.com/ghpvc/?username=Janushsahni\&label=VISITOR+SIGNATURES\&style=for-the-badge\&color=FF0000\&labelColor=080808)" />
-\<img src="[https://img.shields.io/badge/STATUS-ONLINE-FF0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/STATUS-ONLINE-FF0000?style=for-the-badge\&labelColor=080808)" />
-\<img src="[https://img.shields.io/badge/CLASSIFICATION-CYBERSECURITY-8B0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/CLASSIFICATION-CYBERSECURITY-8B0000?style=for-the-badge\&labelColor=080808)" />
+<br/>
 
-\</div>
+<img src="https://komarev.com/ghpvc/?username=Janushsahni&label=VISITOR+SIGNATURES&style=for-the-badge&color=FF0000&labelColor=080808" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-FF0000?style=for-the-badge&labelColor=080808" />
+<img src="https://img.shields.io/badge/CLASSIFICATION-CYBERSECURITY-8B0000?style=for-the-badge&labelColor=080808" />
+
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## ◈ SYSTEM IDENTITY ◈
 
-\</div>
+</div>
 
 ```text
 ┌──────────────────────────────────────────────────────────┐
@@ -41,27 +42,27 @@ I'm a Computer Science student interested in how technology works beneath the su
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## ◈ CURRENT OPERATIONS ◈
 
-\</div>
+</div>
 
-| OPERATION      | OBJECTIVE                          | STATUS    |
-| :------------- | :--------------------------------- | :-------- |
-| WEB SECURITY   | Web & API security research        | ACTIVE    |
-| VAPT           | Vulnerability assessment & testing | ACTIVE    |
-| SOC            | Defensive security fundamentals    | LEARNING  |
-| AI SECURITY    | LLM and AI application security    | EXPLORING |
-| INFRASTRUCTURE | Self-hosted systems & privacy      | BUILDING  |
+| OPERATION | OBJECTIVE | STATUS |
+|:---|:---|:---|
+| WEB SECURITY | Web & API security research | ACTIVE |
+| VAPT | Vulnerability assessment & testing | ACTIVE |
+| SOC | Defensive security fundamentals | LEARNING |
+| AI SECURITY | LLM and AI application security | EXPLORING |
+| INFRASTRUCTURE | Self-hosted systems & privacy | BUILDING |
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## ◈ PROJECT DATABASE ◈
 
-\</div>
+</div>
 
 ### ☁️ MASHCLOUD // Privacy-first cloud infrastructure
 
@@ -87,61 +88,72 @@ Practical security learning through authorised labs, testing and documented case
 - Burp Suite and web application testing
 - Reconnaissance and network enumeration
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Janushsahni?tab=repositories](https://github.com/Janushsahni?tab=repositories)">
-\<img src="[https://img.shields.io/badge/ACCESS-PROJECT_DATABASE-FF0000?style=for-the-badge&logo=github&logoColor=white&labelColor=080808](https://img.shields.io/badge/ACCESS-PROJECT_DATABASE-FF0000?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=080808)" />
-\</a>
+<a href="https://github.com/Janushsahni?tab=repositories">
+<img src="https://img.shields.io/badge/ACCESS-PROJECT_DATABASE-FF0000?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="Access project database" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## ◈ TACTICAL TOOLKIT ◈
 
 ### SECURITY & SYSTEMS
 
-\<img src="[https://skillicons.dev/icons?i=linux,kali,bash,python,cpp,docker,git,github&theme=dark&perline=8](https://skillicons.dev/icons?i=linux,kali,bash,python,cpp,docker,git,github\&theme=dark\&perline=8)" />
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,python,cpp,docker,git,github&theme=dark&perline=8" alt="Security and systems technologies" />
 
 ### DEVELOPMENT & ENGINEERING
 
-\<img src="[https://skillicons.dev/icons?i=react,nodejs,js,html,css,aws,vscode,vim&theme=dark&perline=8](https://skillicons.dev/icons?i=react,nodejs,js,html,css,aws,vscode,vim\&theme=dark\&perline=8)" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,js,html,css,aws,vscode,vim&theme=dark&perline=8" alt="Development technologies" />
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/WEB_SECURITY-FF0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/WEB_SECURITY-FF0000?style=for-the-badge\&labelColor=080808)" /> \<img src="[https://img.shields.io/badge/VULNERABILITY_RESEARCH-8B0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/VULNERABILITY_RESEARCH-8B0000?style=for-the-badge\&labelColor=080808)" /> \<img src="[https://img.shields.io/badge/NETWORK_RECON-C0C0C0?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/NETWORK_RECON-C0C0C0?style=for-the-badge\&labelColor=080808)" /> \<img src="[https://img.shields.io/badge/SELF_HOSTING-FF0000?style=for-the-badge&labelColor=080808](https://img.shields.io/badge/SELF_HOSTING-FF0000?style=for-the-badge\&labelColor=080808)" />
+<img src="https://img.shields.io/badge/WEB_SECURITY-FF0000?style=for-the-badge&labelColor=080808" alt="Web Security" />
+<img src="https://img.shields.io/badge/VULNERABILITY_RESEARCH-8B0000?style=for-the-badge&labelColor=080808" alt="Vulnerability Research" />
+<img src="https://img.shields.io/badge/NETWORK_RECON-C0C0C0?style=for-the-badge&labelColor=080808" alt="Network Recon" />
+<img src="https://img.shields.io/badge/SELF_HOSTING-FF0000?style=for-the-badge&labelColor=080808" alt="Self Hosting" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## ◈ DEVELOPMENT ACTIVITY ◈
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Janushsahni&bg_color=080808&color=ff3030&line=8b0000&point=ffffff&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20LOG](https://github-readme-activity-graph.vercel.app/graph?username=Janushsahni\&bg_color=080808\&color=ff3030\&line=8b0000\&point=ffffff\&area=true\&hide_border=true\&custom_title=SYSTEM%20ACTIVITY%20LOG)" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Janushsahni&bg_color=080808&color=ff3030&line=8b0000&point=ffffff&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20LOG" alt="GitHub contribution activity graph" />
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Janushsahni&show_icons=true&hide_border=true&bg_color=080808&title_color=FF3030&text_color=E0E0E0&icon_color=FF0000](https://github-readme-stats.vercel.app/api?username=Janushsahni\&show_icons=true\&hide_border=true\&bg_color=080808\&title_color=FF3030\&text_color=E0E0E0\&icon_color=FF0000)" height="165" alt="GitHub statistics" />
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Janushsahni&layout=compact&hide_border=true&bg_color=080808&title_color=FF3030&text_color=E0E0E0](https://github-readme-stats.vercel.app/api/top-langs/?username=Janushsahni\&layout=compact\&hide_border=true\&bg_color=080808\&title_color=FF3030\&text_color=E0E0E0)" height="165" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Janushsahni&show_icons=true&hide_border=true&bg_color=080808&title_color=FF3030&text_color=E0E0E0&icon_color=FF0000" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Janushsahni&layout=compact&hide_border=true&bg_color=080808&title_color=FF3030&text_color=E0E0E0" alt="Most used languages" />
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## ◈ ESTABLISH CONNECTION ◈
 
 **Have an interesting project? Let's build something worth protecting.**
 
-\<a href="[https://www.linkedin.com/in/janush-sahni-8b801922b/](https://www.linkedin.com/in/janush-sahni-8b801922b/)">\<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-FF0000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808](https://img.shields.io/badge/LINKEDIN-CONNECT-FF0000?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=080808)" />\</a>
-\<a href="[https://github.com/Janushsahni](https://github.com/Janushsahni)">\<img src="[https://img.shields.io/badge/GITHUB-REPOSITORIES-8B0000?style=for-the-badge&logo=github&logoColor=white&labelColor=080808](https://img.shields.io/badge/GITHUB-REPOSITORIES-8B0000?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=080808)" />\</a>
-\<a href="[https://janushsahni.vercel.app/](https://janushsahni.vercel.app/)">\<img src="[https://img.shields.io/badge/PORTFOLIO-ACCESS-FF0000?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=080808](https://img.shields.io/badge/PORTFOLIO-ACCESS-FF0000?style=for-the-badge\&logo=googlechrome\&logoColor=white\&labelColor=080808)" />\</a>
-\<a href="[https://www.instagram.com/janush_004](https://www.instagram.com/janush_004)">\<img src="[https://img.shields.io/badge/INSTAGRAM-FOLLOW-C0C0C0?style=for-the-badge&logo=instagram&logoColor=white&labelColor=080808](https://img.shields.io/badge/INSTAGRAM-FOLLOW-C0C0C0?style=for-the-badge\&logo=instagram\&logoColor=white\&labelColor=080808)" />\</a>
+<a href="https://www.linkedin.com/in/janush-sahni-8b801922b/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF0000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn" />
+</a>
+<a href="https://github.com/Janushsahni">
+<img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-8B0000?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="GitHub" />
+</a>
+<a href="https://janushsahni.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-ACCESS-FF0000?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=080808" alt="Portfolio" />
+</a>
+<a href="https://www.instagram.com/janush_004">
+<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-C0C0C0?style=for-the-badge&logo=instagram&logoColor=white&labelColor=080808" alt="Instagram" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 ```text
 > CLOSING ENCRYPTED CHANNEL...
@@ -149,8 +161,8 @@ Practical security learning through authorised labs, testing and documented case
 > COME WITH ME IF YOU WANT TO CODE.
 ```
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:3d0000,55\:FF0000,80:3d0000,100:000000&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,25:3d0000,55\:FF0000,80:3d0000,100:000000\&height=110\&section=footer)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:3d0000,55:FF0000,80:3d0000,100:000000&height=110&section=footer" />
 
-\<sub>DESIGNED IN THE STYLE OF SKYNET // BUILT BY JANUSH SAHNI\</sub>
+<sub>DESIGNED IN THE STYLE OF SKYNET // BUILT BY JANUSH SAHNI</sub>
 
-\</div>
+</div>
