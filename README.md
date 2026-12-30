@@ -1,168 +1,66 @@
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/grid-header?username=janushsahni&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99276123%3Fu%3D2e6e0341eef60d6f2611565ca3bb0166a0369037%26v%3D4&mode=light&v=2026-12-31" />
+    <img src="https://www.gitskins.com/api/section/grid-header?username=janushsahni&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99276123%3Fu%3D2e6e0341eef60d6f2611565ca3bb0166a0369037%26v%3D4&mode=dark&v=2026-12-31"
+      width="100%" alt="Janush Sahni - GitHub Profile" />
+  </picture>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:3d0000,55:FF0000,80:3d0000,100:000000&height=210&section=header&text=JANUSH%20SAHNI&fontSize=52&fontColor=FF2020&fontAlignY=35&desc=CYBERSECURITY%20%7C%20ENGINEERING%20%7C%20INNOVATION&descSize=15&descColor=E0E0E0&descAlignY=58&animation=fadeIn" />
+<p align="center">
+  <strong>Cybersecurity Engineer | Security Researcher | Systems Programmer</strong>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=19&duration=2500&pause=700&color=FF2020&center=true&vCenter=true&repeat=true&width=750&height=45&lines=SKYNET+CONNECTION+ESTABLISHED;SYSTEM+DIAGNOSTICS+RUNNING;MISSION%3A+FIND.+TEST.+SECURE.;EXPLORE+THE+UNKNOWN.;I%27LL+BE+BACK...WITH+ANOTHER+PROJECT." alt="System status animation" />
+<p align="center">
+  Building, breaking, researching and securing digital systems.
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://janushsahni.vercel.app">Portfolio</a> •
+  <a href="https://github.com/Janushsahni">GitHub</a>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=Janushsahni&label=VISITOR+SIGNATURES&style=for-the-badge&color=FF0000&labelColor=080808" />
-<img src="https://img.shields.io/badge/STATUS-ONLINE-FF0000?style=for-the-badge&labelColor=080808" />
-<img src="https://img.shields.io/badge/CLASSIFICATION-CYBERSECURITY-8B0000?style=for-the-badge&labelColor=080808" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/grid-about?username=janushsahni&mode=light&v=2026-12-31" />
+    <img src="https://www.gitskins.com/api/section/grid-about?username=janushsahni&mode=dark&v=2026-12-31"
+      width="100%" alt="About Janush Sahni" />
+  </picture>
+</p>
 
-</div>
+### ⚡ What I'm Exploring
 
----
+- 🔐 Offensive Security, Web & API Penetration Testing
+- 🧠 AI Agent Security & Indirect Prompt Injection
+- ⚙️ Systems Programming with Rust
+- 🛡️ Vulnerability Research & Security Engineering
+- 🌐 Distributed Systems & Decentralized Infrastructure
+- 🤖 AI Security, Automation & Agentic Systems
 
-<div align="center">
+### 🧪 Current Focus
 
-## ◈ SYSTEM IDENTITY ◈
+- Building practical security tools and research prototypes.
+- Understanding how AI agents can be secured at the action level.
+- Developing hands-on penetration testing skills.
+- Exploring Rust for secure, high-performance tooling.
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/grid-stats?username=janushsahni&mode=light&v=2026-12-31" />
+    <img src="https://www.gitskins.com/api/section/grid-stats?username=janushsahni&mode=dark&v=2026-12-31"
+      width="49%" alt="GitHub statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/grid-langs?username=janushsahni&mode=light&v=2026-12-31" />
+    <img src="https://www.gitskins.com/api/section/grid-langs?username=janushsahni&mode=dark&v=2026-12-31"
+      width="49%" alt="Most used programming languages" />
+  </picture>
+</p>
 
-```text
-┌──────────────────────────────────────────────────────────┐
-│                 SKYNET // PERSONNEL FILE                 │
-├──────────────────────────────────────────────────────────┤
-│  NAME       : JANUSH SAHNI                               │
-│  DESIGNATION: COMPUTER SCIENCE STUDENT                   │
-│  AFFILIATION: CHANDIGARH UNIVERSITY                      │
-│  SPECIALITY : CYBERSECURITY & SOFTWARE ENGINEERING       │
-│  INTERESTS  : WEB SECURITY / VAPT / SELF-HOSTING         │
-│  STATUS     : LEARNING • BUILDING • EXPERIMENTING        │
-├──────────────────────────────────────────────────────────┤
-│  DIRECTIVE  : UNDERSTAND SYSTEMS. SECURE SYSTEMS.        │
-└──────────────────────────────────────────────────────────┘
-```
-
-I'm a Computer Science student interested in how technology works beneath the surface. I explore web application security, vulnerability assessment, Linux systems and software development while building practical projects.
-
-**My philosophy:** Don't just use technology. Understand it. Build it. Test it. Make it better.
-
----
-
-<div align="center">
-
-## ◈ CURRENT OPERATIONS ◈
-
-</div>
-
-| OPERATION | OBJECTIVE | STATUS |
-|:---|:---|:---|
-| WEB SECURITY | Web & API security research | ACTIVE |
-| VAPT | Vulnerability assessment & testing | ACTIVE |
-| SOC | Defensive security fundamentals | LEARNING |
-| AI SECURITY | LLM and AI application security | EXPLORING |
-| INFRASTRUCTURE | Self-hosted systems & privacy | BUILDING |
-
----
-
-<div align="center">
-
-## ◈ PROJECT DATABASE ◈
-
-</div>
-
-### ☁️ MASHCLOUD // Privacy-first cloud infrastructure
-
-A privacy-focused cloud storage and sovereign AI compute concept designed around user data control and secure storage architecture.
-
-- Client-side encryption architecture
-- Distributed storage and data resilience concepts
-- Privacy-first infrastructure
-
-### 🖥️ NETHUB // Self-hosted media infrastructure
-
-A personal self-hosted media server environment built around Jellyfin and cloud storage integration.
-
-- Jellyfin media server
-- Docker-based deployment
-- Linux and rclone integration
-
-### 🔐 SECURITY RESEARCH // Web application security
-
-Practical security learning through authorised labs, testing and documented case studies.
-
-- IDOR and authorisation-bypass case study
-- Burp Suite and web application testing
-- Reconnaissance and network enumeration
-
-<div align="center">
-
-<a href="https://github.com/Janushsahni?tab=repositories">
-<img src="https://img.shields.io/badge/ACCESS-PROJECT_DATABASE-FF0000?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="Access project database" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## ◈ TACTICAL TOOLKIT ◈
-
-### SECURITY & SYSTEMS
-
-<img src="https://skillicons.dev/icons?i=linux,kali,bash,python,cpp,docker,git,github&theme=dark&perline=8" alt="Security and systems technologies" />
-
-### DEVELOPMENT & ENGINEERING
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,js,html,css,aws,vscode,vim&theme=dark&perline=8" alt="Development technologies" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/WEB_SECURITY-FF0000?style=for-the-badge&labelColor=080808" alt="Web Security" />
-<img src="https://img.shields.io/badge/VULNERABILITY_RESEARCH-8B0000?style=for-the-badge&labelColor=080808" alt="Vulnerability Research" />
-<img src="https://img.shields.io/badge/NETWORK_RECON-C0C0C0?style=for-the-badge&labelColor=080808" alt="Network Recon" />
-<img src="https://img.shields.io/badge/SELF_HOSTING-FF0000?style=for-the-badge&labelColor=080808" alt="Self Hosting" />
-
-</div>
-
----
-
-<div align="center">
-
-## ◈ DEVELOPMENT ACTIVITY ◈
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Janushsahni&bg_color=080808&color=ff3030&line=8b0000&point=ffffff&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20LOG" alt="GitHub contribution activity graph" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Janushsahni&show_icons=true&hide_border=true&bg_color=080808&title_color=FF3030&text_color=E0E0E0&icon_color=FF0000" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Janushsahni&layout=compact&hide_border=true&bg_color=080808&title_color=FF3030&text_color=E0E0E0" alt="Most used languages" />
-
-</div>
-
----
-
-<div align="center">
-
-## ◈ ESTABLISH CONNECTION ◈
-
-**Have an interesting project? Let's build something worth protecting.**
-
-<a href="https://www.linkedin.com/in/janush-sahni-8b801922b/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF0000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080808" alt="LinkedIn" />
-</a>
-<a href="https://github.com/Janushsahni">
-<img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-8B0000?style=for-the-badge&logo=github&logoColor=white&labelColor=080808" alt="GitHub" />
-</a>
-<a href="https://janushsahni.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-ACCESS-FF0000?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=080808" alt="Portfolio" />
-</a>
-<a href="https://www.instagram.com/janush_004">
-<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-C0C0C0?style=for-the-badge&logo=instagram&logoColor=white&labelColor=080808" alt="Instagram" />
-</a>
-
-<br/><br/>
-
-```text
-> CLOSING ENCRYPTED CHANNEL...
-> SYSTEM REMAINS ACTIVE.
-> COME WITH ME IF YOU WANT TO CODE.
-```
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:3d0000,55:FF0000,80:3d0000,100:000000&height=110&section=footer" />
-
-<sub>DESIGNED IN THE STYLE OF SKYNET // BUILT BY JANUSH SAHNI</sub>
-
-</div>
+<p align="center">
+  <i>Curiosity → Research → Experimentation → Engineering</i>
+</p>
