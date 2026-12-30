@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)"
-      srcset="https://janus-profile-engine.vercel.app/api/section/grid-header?username=janushsahni&mode=light&title=Janush%20Sahni&role=Cybersecurity%20Engineer%20%C2%B7%20Security%20Researcher&subtitle=Offensive%20Security%20%C2%B7%20AI%20Agent%20Security%20%C2%B7%20Rust%20Systems&tags=OFFSEC,AI-SEC,RUST,RESEARCH" />
-    <img src="https://janus-profile-engine.vercel.app/api/section/grid-header?username=janushsahni&mode=dark&title=Janush%20Sahni&role=Cybersecurity%20Engineer%20%C2%B7%20Security%20Researcher&subtitle=Offensive%20Security%20%C2%B7%20AI%20Agent%20Security%20%C2%B7%20Rust%20Systems&tags=OFFSEC,AI-SEC,RUST,RESEARCH"
+      srcset="https://janush-profile-engine.vercel.app/api/section/grid-header?username=janushsahni&mode=light&title=Janush%20Sahni&role=Cybersecurity%20Engineer%20%C2%B7%20Security%20Researcher&subtitle=Offensive%20Security%20%C2%B7%20AI%20Agent%20Security%20%C2%B7%20Rust%20Systems&tags=OFFSEC,AI-SEC,RUST,RESEARCH" />
+    <img src="https://janush-profile-engine.vercel.app/api/section/grid-header?username=janushsahni&mode=dark&title=Janush%20Sahni&role=Cybersecurity%20Engineer%20%C2%B7%20Security%20Researcher&subtitle=Offensive%20Security%20%C2%B7%20AI%20Agent%20Security%20%C2%B7%20Rust%20Systems&tags=OFFSEC,AI-SEC,RUST,RESEARCH"
       width="100%" alt="Janush Sahni — Cybersecurity Engineer and Security Researcher" />
   </picture>
 </p>
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <sub>Building, breaking, researching, and securing digital systems — powered by my own open-source <strong>JANUS Profile Engine</strong>.</sub>
+  <sub>Building, breaking, researching, and securing digital systems — powered by my own open-source <strong>JANUSH Profile Engine</strong>.</sub>
 </p>
 
 ---
@@ -27,8 +27,8 @@ I'm **Janush Sahni**, a cybersecurity engineer and security researcher focused o
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)"
-      srcset="https://janus-profile-engine.vercel.app/api/section/grid-about?username=janushsahni&mode=light&title=whoami%20--verbose&role=Cybersecurity%20Engineer%20%C2%B7%20Security%20Researcher&bio=Researching%20offensive%20security%2C%20AI%20agent%20safety%2C%20and%20secure%20Rust%20systems.%20Documenting%20mechanics%2C%20experiments%2C%20and%20engineering%20notes%20publicly." />
-    <img src="https://janus-profile-engine.vercel.app/api/section/grid-about?username=janushsahni&mode=dark&title=whoami%20--verbose&role=Cybersecurity%20Engineer%20%C2%B7%20Security%20Researcher&bio=Researching%20offensive%20security%2C%20AI%20agent%20safety%2C%20and%20secure%20Rust%20systems.%20Documenting%20mechanics%2C%20experiments%2C%20and%20engineering%20notes%20publicly."
+      srcset="https://janush-profile-engine.vercel.app/api/section/grid-about?username=janushsahni&mode=light&title=whoami%20--verbose&role=Cybersecurity%20Engineer%20%C2%B7%20Security%20Researcher&bio=Researching%20offensive%20security%2C%20AI%20agent%20safety%2C%20and%20secure%20Rust%20systems.%20Documenting%20mechanics%2C%20experiments%2C%20and%20engineering%20notes%20publicly." />
+    <img src="https://janush-profile-engine.vercel.app/api/section/grid-about?username=janushsahni&mode=dark&title=whoami%20--verbose&role=Cybersecurity%20Engineer%20%C2%B7%20Security%20Researcher&bio=Researching%20offensive%20security%2C%20AI%20agent%20safety%2C%20and%20secure%20Rust%20systems.%20Documenting%20mechanics%2C%20experiments%2C%20and%20engineering%20notes%20publicly."
       width="100%" alt="About Janush Sahni and core focus areas" />
   </picture>
 </p>
@@ -60,7 +60,7 @@ I'm **Janush Sahni**, a cybersecurity engineer and security researcher focused o
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[JANUS Profile Engine](https://github.com/Janushsahni/janus-profile-engine)** | Custom terminal-aesthetic, pixel-grid SVG graphics API powering this profile (zero paid APIs, SSRF-safe avatar inlining, REST + optional GraphQL). | TypeScript · SVG · Vercel |
+| **[JANUSH Profile Engine](https://github.com/Janushsahni/janush-profile-engine)** | Custom terminal-aesthetic, pixel-grid SVG graphics API powering this profile (zero paid APIs, SSRF-safe avatar inlining, REST + optional GraphQL). | TypeScript · SVG · Vercel |
 | **[Cyber Notes & TIL](https://janush-notes.vercel.app)** | Public cybersecurity notebook and daily learning log synced from Obsidian. | Quartz · Markdown · CSS |
 | **[surgiledger-web](https://github.com/Janushsahni/surgiledger-web)** | SurgiLedger 3D launch website, documentation, walkthrough video, and Android APK releases. | HTML · CSS · JavaScript |
 | **[sevcventra](https://github.com/Janushsahni/sevcventra)** | Public TypeScript web application repository. | TypeScript · CSS |
@@ -72,14 +72,14 @@ I'm **Janush Sahni**, a cybersecurity engineer and security researcher focused o
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)"
-      srcset="https://janus-profile-engine.vercel.app/api/section/grid-stats?username=janushsahni&mode=light" />
-    <img src="https://janus-profile-engine.vercel.app/api/section/grid-stats?username=janushsahni&mode=dark"
+      srcset="https://janush-profile-engine.vercel.app/api/section/grid-stats?username=janushsahni&mode=light" />
+    <img src="https://janush-profile-engine.vercel.app/api/section/grid-stats?username=janushsahni&mode=dark"
       width="49%" alt="Janush Sahni GitHub statistics" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: light)"
-      srcset="https://janus-profile-engine.vercel.app/api/section/grid-langs?username=janushsahni&mode=light" />
-    <img src="https://janus-profile-engine.vercel.app/api/section/grid-langs?username=janushsahni&mode=dark"
+      srcset="https://janush-profile-engine.vercel.app/api/section/grid-langs?username=janushsahni&mode=light" />
+    <img src="https://janush-profile-engine.vercel.app/api/section/grid-langs?username=janushsahni&mode=dark"
       width="49%" alt="Janush Sahni programming language distribution" />
   </picture>
 </p>
@@ -89,8 +89,8 @@ I'm **Janush Sahni**, a cybersecurity engineer and security researcher focused o
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)"
-      srcset="https://janus-profile-engine.vercel.app/api/section/grid-activity?username=janushsahni&mode=light" />
-    <img src="https://janus-profile-engine.vercel.app/api/section/grid-activity?username=janushsahni&mode=dark"
+      srcset="https://janush-profile-engine.vercel.app/api/section/grid-activity?username=janushsahni&mode=light" />
+    <img src="https://janush-profile-engine.vercel.app/api/section/grid-activity?username=janushsahni&mode=dark"
       width="100%" alt="Janush Sahni GitHub activity matrix" />
   </picture>
 </p>
