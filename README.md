@@ -17,7 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://janushsahni.vercel.app">Portfolio</a> •
+  <a href="https://janushsahni.vercel.app/">Portfolio</a> •
+  <a href="https://notes.janyshh.dpdns.org/">Cyber Notes &amp; TIL</a> •
+  <a href="https://www.linkedin.com/in/janush-sahni">LinkedIn</a> •
   <a href="https://github.com/Janushsahni">GitHub</a>
 </p>
 
